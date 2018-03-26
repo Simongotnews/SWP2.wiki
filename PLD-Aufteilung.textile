@@ -5,7 +5,10 @@
 1.4	Einschränkungen, Randbedingungen und Ausnahmen	7
 1.5	Benutzer und alle anderen bekannten Interessengruppen	7
 1.6	Schnittstellen	7
+
 2	Projektlösungsansatz	8
+--> 
+
 3	Business Case	9
 3.1	Managementzusammenfassung	9
 3.2	Gründe	9
@@ -16,8 +19,14 @@
 3.7	Kosten	9
 3.8	Investitionsrechnung	9
 3.9	Hauptrisiken	9
+--> Simon
+
 4	Projektmanagementteamstruktur	10
+--> Andre
+
 5	Rollenbeschreibung	11
+--> Andre
+
 6	Qualitätsmanagementstrategie	12
 6.1	Einführung inklusive Zweck, Ziele und Umfang	12
 6.2	Qualitätsmanagementverfahren	12
