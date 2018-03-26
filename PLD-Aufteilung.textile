@@ -17,6 +17,7 @@
 3.5	Erwartete negativen Nebeneffekte	9
 3.6	Zeitrahmen	9
 3.7	Kosten	9
+--> Aybullah/Serhat, Amir/Simon
 3.8	Investitionsrechnung	9
 3.9	Hauptrisiken	9
 --> Simon
