@@ -53,6 +53,7 @@
 7.8	Rollen und Verantwortlichkeiten	13
 7.9	Bewertungsskala für Priorität	13
 7.10	Bewertungsskala für den Schweregrad	13
+--> Tatjana
 
 8	Risiko-Managementstrategie	14
 8.1	Einführung	14
@@ -69,7 +70,7 @@
 8.12	Frühwarnindikatoren	14
 8.13	Risikotoleranzen	14
 8.14	Risikobudget und Verwendungsrichtlinien	14
---> Tatjana
+--> Tetiana
 
 9	Kommunikationsmanagementstrategie	15
 9.1	Einführung	15
