@@ -1,6 +1,6 @@
 Seminarplanung
 
-9.4.18
+==9.4.18==
 Tatjana - Github
 Swift - Simone
 XCode - Patrick
