@@ -5,9 +5,10 @@
 1.4	Einschränkungen, Randbedingungen und Ausnahmen	7
 1.5	Benutzer und alle anderen bekannten Interessengruppen	7
 1.6	Schnittstellen	7
+--> Tobias
 
 2	Projektlösungsansatz	8
---> 
+--> Patrick
 
 3	Business Case	9
 3.1	Managementzusammenfassung	9
@@ -39,6 +40,8 @@
 6.5	Berichterstattung	12
 6.6	Zeitplanung der Qualitätsmanagementaktivitäten	12
 6.7	Rollen und Verantwortlichkeiten	12
+--> Serhat
+
 7	Konfigurationsmanagementstrategie	13
 7.1	Einführung	13
 7.2	Verfahren für das Konfigurationsmanagement	13
@@ -50,6 +53,7 @@
 7.8	Rollen und Verantwortlichkeiten	13
 7.9	Bewertungsskala für Priorität	13
 7.10	Bewertungsskala für den Schweregrad	13
+
 8	Risiko-Managementstrategie	14
 8.1	Einführung	14
 8.2	Risiko-Managementverfahren	14
@@ -65,6 +69,7 @@
 8.12	Frühwarnindikatoren	14
 8.13	Risikotoleranzen	14
 8.14	Risikobudget und Verwendungsrichtlinien	14
+--> Tatjana
 
 9	Kommunikationsmanagementstrategie	15
 9.1	Einführung	15
@@ -89,7 +94,10 @@
 10.8	Toleranzen in Umfang, Zeit und Kosten	16
 10.9	Produktbeschreibung inklusive Qualitätstoleranzen	16
 10.10	Zeitplanung	16
+--> Halim
+
 11	Projektsteuerungsmittel	17
+
 Anhang	18
 A.1	Register offener Punkte (Issue Register)	18
 A.2	Konfigurationsdatensatz (Configuration Item Record)	18
