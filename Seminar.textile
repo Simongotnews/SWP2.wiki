@@ -1,11 +1,12 @@
 Seminarplanung
 
 9.4.18
-Tatjana - Github
+Github - Tetiana
+Zeiterfassung - Andre
 Swift - Simone
-XCode - Patrick
 
 16.4.18
+XCode - Patrick
 Grafikerstellung - Simon
 GIT - Amir
 
