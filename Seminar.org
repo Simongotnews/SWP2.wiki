@@ -1,11 +1,11 @@
-# Seminarplanung
+* Seminarplanung
 
-## 9.4.18
+** 9.4.18
 Tatjana - Github
 Swift - Simone
 XCode - Patrick
 
-## 16.4.18
+** 16.4.18
 Grafikerstellung - Simon
 GIT - Amir
 
