@@ -7,10 +7,12 @@ Swift - Simone
 
 16.4.18
 XCode - Patrick
-Grafikerstellung - Simon
 GIT - Amir
 
-
+23.4.18
+Grafikerstellung - Simon
 Gamecenter - Halim
+
+30.4.18
 Cocos 2D Grafik - Tobias
 Cocos 2D Sound - Aybullah
