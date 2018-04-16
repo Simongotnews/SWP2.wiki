@@ -10,9 +10,11 @@ XCode - Patrick
 GIT - Amir
 
 23.4.18
+SpriteKit Grafik - Tobias
 Grafikerstellung - Simon
-Gamecenter - Halim
 
 30.4.18
-Cocos 2D Grafik - Tobias
-Cocos 2D Sound - Aybullah
+SpriteKit Sound - Aybullah
+Gamecenter - Halim
+
+7.5.18
